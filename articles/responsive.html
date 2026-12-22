@@ -1,1 +1,17 @@
-<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>طراحی واکنش‌گرا | Web Master</title><meta name="description" content="سایتی که روی هر صفحه‌ای درست باشد."><link rel="canonical" href="https://webmaster313.github.io/articles/responsive.html"><link rel="icon" href="../favicon.ico"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap"><link rel="stylesheet" href="../assets/style.css"></head><body><header><a class="brand" href="../">Web Master</a><nav><a href="../">خانه</a><a href="../#articles">همه مقاله‌ها</a></nav></header><main class="read"><p><a href="../">خانه</a> / <a href="../#articles">مقاله‌ها</a> / طراحی واکنش‌گرا</p><h1>طراحی واکنش‌گرا</h1><p><strong>سایتی که روی هر صفحه‌ای درست باشد.</strong></p><p>برچسب viewport را فراموش نکنید و به جای عرض ثابت از درصد و rem استفاده کنید.</p><p>اول برای موبایل طراحی کنید و با media query برای صفحه‌های بزرگ‌تر گسترش دهید.</p><a class="btn" href="javascript.html">مقاله بعدی: شروع JavaScript</a></main></body></html>
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>طراحی واکنش‌گرا | Web Master</title><meta name="description" content="سایتی که روی هر صفحه‌ای درست باشد."><link rel="canonical" href="https://webmaster313.github.io/articles/responsive.html"><link rel="icon" href="../favicon.ico"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap"><link rel="stylesheet" href="../assets/style.css"></head><body><header><a class="brand" href="../">Web Master</a><nav><a href="../">خانه</a><a href="../#articles">همه مقاله‌ها</a></nav></header><main class="read"><p><a href="../">خانه</a> / <a href="../#articles">مقاله‌ها</a> / طراحی واکنش‌گرا</p><h1>طراحی واکنش‌گرا</h1><p><strong>سایتی که روی هر صفحه‌ای درست باشد.</strong></p>
+<p>طراحی واکنش‌گرا یعنی سایت روی موبایل، تبلت و رایانه درست و خوانا دیده شود.</p>
+<h2>اولین قدم</h2>
+<pre dir="ltr" style="text-align:left;overflow:auto;background:#161225;color:#eee;padding:14px;border-radius:10px"><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code></pre>
+<h2>اول موبایل</h2>
+<p>ابتدا ظاهر صفحه‌ی کوچک را بنویسید، سپس برای صفحه‌های بزرگ‌تر قانون اضافه کنید.</p>
+<pre dir="ltr" style="text-align:left;overflow:auto;background:#161225;color:#eee;padding:14px;border-radius:10px"><code>.box { display: block; }
+img { max-width: 100%; height: auto; }
+
+@media (min-width: 768px) {
+  .box { display: flex; }
+}</code></pre>
+<h2>نکته‌ها</h2>
+<p>به جای عرض ثابت از درصد و rem استفاده کنید. دکمه‌ها باید با انگشت به‌راحتی لمس شوند.</p>
+<h2>تمرین</h2>
+<p>در ابزار توسعه‌دهنده‌ی مرورگر (F12) حالت موبایل را روشن کنید و صفحه‌تان را بررسی کنید.</p>
+<a class="btn" href="javascript.html">مقاله بعدی: شروع JavaScript</a></main></body></html>
